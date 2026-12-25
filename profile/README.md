@@ -1,6 +1,6 @@
  # Willkommen bei Revace.de! 👋
 
-Hallo! Dies ist die offizielle GitHub-Organisation für das **Revace.net** Netzwerk.
+Hallo! Dies ist die offizielle GitHub-Organisation für das **Revace.de** Netzwerk.
 
 Hier teilen wir unsere öffentlichen Projekte.
 
